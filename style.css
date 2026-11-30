@@ -1,0 +1,63 @@
+/* removes the scroll bar from left and right  */
+body::-webkit-scrollbar {
+    display: none;
+}
+
+
+.movie_container {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    width: 1300px;
+    margin: auto;
+    margin-top: 1.5rem;
+}
+
+/* styling the data shown from   the js  */
+
+.main {
+    max-width: 300px;
+    text-align: center;
+}
+
+.hovereffect {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 300px;
+    height: 350px;
+    overflow: hidden;
+    transition: 0.7s ease;
+}
+
+.hovereffect .image {
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px solid white;
+    transition: 0.7s ease;
+    transform: translateZ(0);
+
+
+
+
+}
+
+
+
+.hovereffect:hover .image {
+    /* translate z axis is infront of us  */
+    transform: scale(1.1) translateZ(50px);
+}
+
+/* button */
+button {
+    /* the important excludes the bootstrap and takes our css */
+    font-weight: bold !important;
+    
+}
